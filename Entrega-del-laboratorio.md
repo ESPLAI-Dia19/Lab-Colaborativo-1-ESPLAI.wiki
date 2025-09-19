@@ -49,12 +49,12 @@ Además, desde el apartado de Issues, podemos acceder a "milestones" y agregar u
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso8.2.png)
 
 ## 9. (Opcional) Contribución externa
-Forkeamos nuestro repositorio en uno nuevo, clonando el proyecto. Creamos un archivo de agradecimientos.txt, y desde la pagina principal, pinchamos en "Contribute" para solicitar una nueva pull request al repositorio original. Esto abre una pull request que podemos aceptar y mergear.
+Forkeamos nuestro repositorio en uno nuevo, clonando el proyecto. Creamos un archivo de [agradecimientos.txt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/agradecimientos.txt), y desde la pagina principal, pinchamos en "Contribute" para solicitar una nueva pull request al repositorio original. Esto abre una pull request que podemos aceptar y mergear.
 En rojo aparece subrallado de donde viene esta pull request, que podemos comprobar que viene de otro repositorio:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso9.1.png)
 
 ## 10. Avanzado PRO – GitHub Actions
-Entrando a Actions, creamos una vacia, y utilizando YAML, agregamos un script que nos permite hacer esta función. Una vez mergeado al proyecto, podemos comporbar como el sistema funciona, comprobando que los archivos no están vacios:
+Entrando a Actions, creamos una vacia, y utilizando YAML, agregamos un [Script](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/tree/main/.github/workflows) que nos permite hacer esta función. Una vez mergeado al proyecto, podemos comporbar como el sistema funciona, comprobando que los archivos no están vacios:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso10.1.png)
  
 
