@@ -32,12 +32,14 @@ Una vista general de los 3 issues con sus tipos y milestones
 ## 6. Conflicto intencionado
 Después de seguir los pasos de intentar mergear 2 ramas que han cambiado la misma línea, la primera rama si se mergea con éxito, pero cuando viene la segunda, salta el conflicto:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso6.1.png)
+
 Desde el propio GitHub hay un editor Web que nos permite solucionar el conflicto, accediendo al archivo y decidiendo con que lineas quedarnos o si queremos cambiarlo todo. Una vez hecho, se vuelve pedir revisión y nos deja mergear:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso6.2.png)
  
 ## 7. Revisiones cruzadas
 Aqui podemos ver donde se aprueban los pull request:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso7.1.png)
+
 Nos aparecen los comentarios y acciones que han habido durante el proceso de "revisión" hasta poder mergear una vez aprovado:
 ![alt](https://github.com/ESPLAI-Dia19/Lab-Colaborativo-1-ESPLAI/blob/main/img/paso7.2.png)
  
